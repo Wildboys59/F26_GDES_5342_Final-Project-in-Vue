@@ -1,5 +1,7 @@
 <script setup>
-@import "./Typography-Knicks-Sheet.css";
+
+import "./Typography-Knicks-Sheet.css";
+import TopNav from "@/components/TopNav.vue";
 
 const decades = [
   {
@@ -52,7 +54,6 @@ const decades = [
 
 
 <template>
-
 
 
 </template>
