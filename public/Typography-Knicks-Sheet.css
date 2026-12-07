@@ -1,0 +1,63 @@
+body {
+    font-size: 16px; /* 16px === 1rem */
+    margin: 0;
+    color: white;
+}
+
+
+main {
+    p {
+        text-align: justify;
+        font-family: Roboto Mono, Menlo, Consolas, monospace;
+    }
+
+    h1, h2, h3, h4, h5 {
+        font-family: Georgia sans, serif;
+    }
+
+    h1 /*Big header*/
+    {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: .5rem;
+        margin-top: .5rem;
+        color: white;
+    }
+
+    h2 /*page drop text*/
+    {
+        font-size: 1rem;
+        margin-bottom: 0.3rem;
+        text-transform: uppercase;
+        font-weight: 200;
+        color: white;
+    }
+
+    h3 /*Years ex*/
+    {
+        font-size: 1.5rem;
+        margin-bottom: 0.3rem;
+        text-transform: uppercase;
+        font-weight: 200;
+        color: #F48328;
+    }
+
+    h4 /*Caption*/
+    {
+        font-size: .75rem;
+        margin-bottom: 0.3rem;
+        text-transform: uppercase;
+        font-weight: 200;
+        color: #F48328;
+    }
+
+    h5 /*Header click*/
+    {
+        font-size: 1rem;
+        margin-bottom: 0.3rem;
+        text-transform: uppercase;
+        font-weight: 200;
+        color: #086DB5;
+    }
+}
+
