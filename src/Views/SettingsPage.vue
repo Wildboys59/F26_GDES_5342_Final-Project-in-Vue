@@ -1,6 +1,7 @@
 <script setup>
-import:
-import:
+import SettingsPage from "@/Views/SettingsPage.vue";
+
+importScripts(SettingsPage)
 
 </script>
 
@@ -10,7 +11,7 @@ import:
 
 <style>
 @media screen and (width < 700px) {
-  .stats-page {
+  .history-page {
     font-size: 1rem !important;
   }
 }
