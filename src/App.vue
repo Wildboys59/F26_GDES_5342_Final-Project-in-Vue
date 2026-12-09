@@ -1,6 +1,6 @@
 <script setup>
 import { RouterView } from 'vue-router'
-import NavTop from './views/NavTop.vue'
+import NavTop from '@/views/NavTop.vue'
 </script>
 
 <template>

@@ -1,5 +1,5 @@
 <script setup>
-import NewHistoryData from "@/Data/NewHistoryData.js";
+import NewHistoryData from "@/data/NewHistoryData.js";
 </script>
 
 <template>
@@ -12,5 +12,7 @@ import NewHistoryData from "@/Data/NewHistoryData.js";
 </template>
 
 <style scoped>
-
+h1 {
+  text-decoration: underline;
+}
 </style>
