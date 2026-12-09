@@ -1,13 +1,22 @@
+<script setup>
+import championshipPhoto from '../assets/knicks-championship.jpeg'
+</script>
+
 <template>
   <main class="knicks-home">
     <h1>WELCOME TO THE GARDEN</h1>
 
     <section class="hero-grid">
+
       <div class="featured-image">
-        <!-- Add your featured Knicks image here later -->
+        <img
+            :src="championshipPhoto"
+            alt="New York Knicks celebrating their championship"
+        />
       </div>
 
       <div class="game-panels">
+
         <section class="game-card">
           <h2>LATEST GAME</h2>
           <h3>KNICKS WIN!</h3>
@@ -29,10 +38,14 @@
           <p>NOV 25 • 7:30 PM ET</p>
           <p>MADISON SQUARE GARDEN</p>
 
-          <RouterLink class="schedule-button" to="/schedule">
+          <RouterLink
+              class="schedule-button"
+              to="/schedule"
+          >
             VIEW SCHEDULE →
           </RouterLink>
         </section>
+
       </div>
     </section>
 
@@ -40,6 +53,7 @@
       <h2>EXPLORE THE KNICKS</h2>
 
       <div class="explore-grid">
+
         <RouterLink class="explore-card" to="/roster">
           <h3>ROSTER</h3>
           <p>EXPLORE →</p>
@@ -54,6 +68,7 @@
           <h3>HISTORY</h3>
           <p>EXPLORE →</p>
         </RouterLink>
+
       </div>
     </section>
   </main>
@@ -81,24 +96,24 @@ h1 {
   gap: 15px;
 }
 
+/* Championship photo */
+
 .featured-image {
   background-color: #0c395b;
   aspect-ratio: 1.88;
   position: relative;
   overflow: hidden;
-  background-image:
-      linear-gradient(to top right,
-      transparent 49.9%, #a5bbc9 50%, transparent 50.1%),
-      linear-gradient(to bottom right,
-      transparent 49.9%, #a5bbc9 50%, transparent 50.1%);
 }
 
 .featured-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 35%;
   display: block;
 }
+
+/* Game information */
 
 .game-panels {
   display: grid;
@@ -137,7 +152,7 @@ h1 {
 }
 
 .score {
-  background: white;
+  background-color: white;
   color: #086db5;
   display: flex;
   justify-content: space-between;
@@ -150,13 +165,20 @@ h1 {
 
 .schedule-button {
   display: inline-block;
-  background: #f48328;
+  background-color: #f48328;
   color: white;
   padding: 5px 8px;
   margin-top: 4px;
   font-size: 9px;
   text-decoration: none;
 }
+
+.schedule-button:hover {
+  background-color: white;
+  color: #086db5;
+}
+
+/* Explore the Knicks */
 
 .explore {
   margin-top: 90px;
@@ -177,7 +199,7 @@ h1 {
 
 .explore-card {
   display: block;
-  background: white;
+  background-color: white;
   color: #086db5;
   min-height: 70px;
   padding: 10px;
@@ -197,9 +219,11 @@ h1 {
 }
 
 .explore-card:hover {
-  background: #f48328;
+  background-color: #f48328;
   color: white;
 }
+
+/* Mobile layout */
 
 @media (max-width: 700px) {
   .knicks-home {
@@ -209,6 +233,10 @@ h1 {
 
   .hero-grid {
     grid-template-columns: 1fr;
+  }
+
+  .featured-image {
+    aspect-ratio: 1.5;
   }
 
   .game-panels {
