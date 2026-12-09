@@ -1,7 +1,7 @@
 <script setup>
 import {ref, watch} from "vue";
 import {useRoute} from 'vue-router';
-import NewHistoryData from "@/Data/NewHistoryData.js";
+import newHistoryData from "@/Data/NewHistoryData.js";
 
 const route = useRoute()
 const history = ref(null)
@@ -20,12 +20,12 @@ watch(
 </script>
 
 <template>
-  <div v-if="History" class="container">
-    <h4 v-text="`${history.subtitle} ${history.description}}</h4>
+  <div v-if="history" class="container">
+    <h4 v-text="`${history.subtitle}' ${history.description}`"/>
 
     <img :src="history.photo"/>
 
-    <p v-text="history.paragraphs"/>
+    <p v-text="history.paragraph"/>
 
   </div>
 

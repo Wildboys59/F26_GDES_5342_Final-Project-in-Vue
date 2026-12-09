@@ -11,14 +11,12 @@ import HistoryNav from "@/views/Knicks-History/HistoryNav.vue";
 
     <p>History page</p>
 
-
-    <p>History page</p>
-
     <template #top>
       <HistoryNav/>
     </template>
 
     <template #bottom>
+      ikd
       <HistoryCard/>
     </template>
 
