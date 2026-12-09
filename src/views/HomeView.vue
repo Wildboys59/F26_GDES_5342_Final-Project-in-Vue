@@ -113,64 +113,95 @@ h1 {
   display: block;
 }
 
-/* Game information */
+/* Game information panels */
 
 .game-panels {
   display: grid;
-  grid-template-rows: 44fr 56fr;
-  gap: 12px;
+  grid-template-rows: 1fr 1fr;
+  gap: 15px;
 }
 
 .game-card {
   background-color: #0c395b;
-  border-radius: 4px;
-  padding: 10px;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .game-card h2 {
-  font-size: 15px;
+  color: white;
+  font-size: 20px;
   font-weight: bold;
-  margin: 0 0 3px;
+  margin: 0 0 12px;
 }
 
 .game-card h3 {
   color: #f48328;
-  font-size: 12px;
+  font-size: 22px;
   font-weight: bold;
-  margin: 0;
+  margin: 0 0 8px;
 }
 
 .game-card h4 {
-  font-size: 12px;
+  color: white;
+  font-size: 18px;
   font-weight: bold;
-  margin: 0 0 5px;
+  margin: 0 0 16px;
 }
 
 .game-card p {
-  font-size: 9px;
-  margin: 3px 0;
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 4px 0;
 }
+
+/* Scoreboard */
 
 .score {
   background-color: white;
   color: #086db5;
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  padding: 5px 8px;
-  margin: 5px 0;
-  max-width: 80%;
-  font-size: 12px;
+  padding: 12px 16px;
+  margin: 8px 0 12px;
+  width: 100%;
+  max-width: none;
+  border-radius: 4px;
+  font-size: 20px;
   font-weight: bold;
 }
 
+.score span {
+  font-weight: bold;
+}
+
+.score span:nth-child(2) {
+  font-size: 26px;
+}
+
+.score + p {
+  text-align: center;
+}
+
+/* Schedule button */
+
 .schedule-button {
-  display: inline-block;
+  display: block;
   background-color: #f48328;
   color: white;
-  padding: 5px 8px;
-  margin-top: 4px;
-  font-size: 9px;
+  padding: 12px 16px;
+  margin-top: 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
   text-decoration: none;
+  transition: background-color 0.2s;
 }
 
 .schedule-button:hover {
