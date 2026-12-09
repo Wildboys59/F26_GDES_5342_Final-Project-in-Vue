@@ -1,5 +1,5 @@
 <script setup>
-import SettingsPage from "@/Views/SettingsPage.vue";
+import SettingsPage from "@/Data/SettingsFile.js"
 
 importScripts(SettingsPage)
 

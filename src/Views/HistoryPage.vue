@@ -1,5 +1,7 @@
 <script setup>
-import NavTop from "@/components/NavTop.vue";
+import "@/components/NavTop.vue";
+import "@/assets/Typography-Knicks-Sheet.css";
+import "@/views/Layouts/Inner-Layouts.vue";
 
 
 const decades = [
@@ -11,7 +13,7 @@ const decades = [
   {
     decade: "1950s",
     subtitle: "Early Championship Contenders",
-    description: "The New York Knicks were founded",
+    description: "During the 1950s, the Knicks became one of the NBA's early powerhouses. They reached three consecutive NBA Finals from 1951 to 1953 but lost all three championships to the Rochester Royals and Minneapolis Lakers. Led by players such as Harry Gallatin, Carl Braun and Dick McGuire, the Knicks remained competitive throughout much of the decade but couldn't capture their first championship.",
   },
   {
     decade: "1960s",
