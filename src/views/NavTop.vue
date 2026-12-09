@@ -1,12 +1,12 @@
 <script setup>
 const links = [
-  { name: 'ROSTER', path: '/roster' },
-  { name: 'HISTORY', path: '/history' },
-  { name: 'STATS', path: '/stats' },
-  { name: 'NEWS', path: '/news' },
-  { name: 'STAFF', path: '/staff' },
-  { name: 'SHOP', path: '/shop' },
-  { name: 'SCHEDULE', path: '/schedule' }
+  {name: 'ROSTER', path: '/roster'},
+  {name: 'HISTORY', path: '/history'},
+  {name: 'STATS', path: '/stats'},
+  {name: 'NEWS', path: '/news'},
+  {name: 'STAFF', path: '/staff'},
+  {name: 'SHOP', path: '/shop'},
+  {name: 'SCHEDULE', path: '/schedule'},
 ]
 
 const logoUrl = import.meta.env.BASE_URL + 'knicks-logo.png'
@@ -15,18 +15,12 @@ const logoUrl = import.meta.env.BASE_URL + 'knicks-logo.png'
 <template>
   <header class="header">
     <nav class="navbar">
-      <RouterLink to="/" class="logo">
-        <img :src="logoUrl" alt="New York Knicks" />
-      </RouterLink>
+      <router-link :to="{ name: 'home' }" class="logo">
+        <img :src="logoUrl" alt="New York Knicks"/>
+      </router-link>
 
       <div class="nav-links">
-        <RouterLink
-            v-for="link in links"
-            :key="link.name"
-            :to="link.path"
-        >
-          {{ link.name }}
-        </RouterLink>
+        <router-link :to="{ name: 'roster' }">My roster</router-link>
       </div>
 
       <span class="settings" aria-label="Settings icon">

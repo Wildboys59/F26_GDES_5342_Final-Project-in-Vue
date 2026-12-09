@@ -5,8 +5,8 @@ import NavTop from './views/NavTop.vue'
 
 <template>
   <div class="website">
-    <NavTop />
-    <RouterView />
+    <nav-top />
+    <router-view />
   </div>
 </template>
 
