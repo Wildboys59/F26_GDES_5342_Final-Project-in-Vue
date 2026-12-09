@@ -21,6 +21,7 @@ const logoUrl = import.meta.env.BASE_URL + 'knicks-logo.png'
 
       <div class="nav-links">
         <router-link :to="{ name: 'roster' }">My roster</router-link>
+        <router-link :to="{ name: 'history' }">Team History</router-link>
       </div>
 
       <span class="settings" aria-label="Settings icon">
