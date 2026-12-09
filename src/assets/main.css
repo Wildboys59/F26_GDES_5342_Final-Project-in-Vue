@@ -1,14 +1,48 @@
-@import "Typography-Knicks-Sheet.css";
+@import "@/assets/Typography-Knicks-Sheet.css";
 
 :root {
   --Knicksorgange: #F48328;
   --Knicksblue: #086DB5;
   --White: #ffffff;
+  --Knicksdarkblue: #0C395B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  background-color: #282726;
-  font-family: Georgia sans, serif;
-  display: flex;
-  justify-content: center;
+  background-color: #202020;
+  font-family: Georgia, 'Times New Roman', serif;
+  margin: 0;
+  padding: 8px 16px;
+  min-height: 100vh;
+  display: block;
+}
+
+#app {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 5px;
+  }
 }

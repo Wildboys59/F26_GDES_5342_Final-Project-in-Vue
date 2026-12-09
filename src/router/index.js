@@ -1,47 +1,28 @@
-import {createRouter, createWebHistory} from 'vue-router'
-
-/*Insert our imported sections here/*
- */
-import KnicksHistory from '@/views/HistoryPage.vue';
+import { createRouter, createWebHistory } from 'vue-router'
+import HomeView from '../views/HomeView.vue'
+import Homepage from "@/views/new-stuff/Homepage.vue";
+import Roster from "@/views/new-stuff/Roster.vue";
 
 const router = createRouter({
-    history: createWebHistory(import.meta.env.BASE_URL),
-    routes: [
-        {
-            path: '/',
-            name: 'home',
-            component: KnicksHomepage,
-            meta: {
-                prettyName: 'Home page',
-                hideMe: true,
-            }
-        },
-        {
-            path: '/Knicksoster',
-            name: 'roster',
-            component: KnicksRoster,
-            meta: {
-                prettyName: 'roster',
-            }
-        },
-        {
-            path: '/historypage',
-            name: 'history',
-            component: KnicksHistory,
-            redirect: {name: 'Knickshistory'},
-            /* These are this page's route's) child routes (or pages) */
-            children: [
-                {
-                    path: '',
-                    name: 'new-faculty',
-                    component: NewFaculty,
-                }
-            ],
-            meta: {
-                prettyName: 'Faculty and Staff',
-            }
-        }
-    ],
+  history: createWebHistory(import.meta.env.BASE_URL),
+
+  routes: [
+    {
+      path: '/',
+      name: 'home',
+      component: Homepage,
+    },
+    {
+      path: '/roster',
+      name: 'roster',
+      component: Roster
+    },
+    {
+      path: '/history',
+      name: 'history',
+      component: () => import('../components/HistoryPage.vue'),
+    },
+  ],
 })
 
 export default router
