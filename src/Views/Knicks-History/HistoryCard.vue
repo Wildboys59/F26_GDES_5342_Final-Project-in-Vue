@@ -10,7 +10,7 @@ const props = defineProps({
 <template>
 
   <p class="history-card">
-    <span class="">{{ props.theirInfo.decade }} {{ props.theirInfo.description }}</span>
+    <span class="">{{ props.theirInfo.decades }} {{ props.theirInfo.description }}</span>
     <span class="paragraph">{{ props.theirInfo.paragraph }}</span>
   </p>
 
@@ -23,11 +23,11 @@ p.history-card {
   span {
     display: block;
 
-    &.name {
+    &.decades {
       font-weight: bold;
     }
 
-    &.title {
+    &.description {
       font-style: italic;
     }
   }

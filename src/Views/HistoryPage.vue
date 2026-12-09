@@ -1,19 +1,18 @@
 <script setup>
-import "@/assets/Typography-Knicks-Sheet.css";
-import "@/views/history-page.vue";
+import InnerLayouts from "@/Views/Layouts/Inner-Layouts.vue";
 
 </script>
-<p>Hello World</p>
 
 <template>
 
+  <innerLayout>
+
+    <p>This is my history page!</p>
+
+  </innerLayout>
 
 </template>
 
-<style>
-@media screen and (width < 700px) {
-  .history-page {
-    font-size: 1rem !important;
-  }
-}
+<style scoped>
+
 </style>

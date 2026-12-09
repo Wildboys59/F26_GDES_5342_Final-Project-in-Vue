@@ -1,31 +1,24 @@
 <script setup>
+import InnerLayouts from "@/Views/Layouts/Inner-Layouts.vue";
+import HistoryNav from "@/Views/Knicks-History/HistoryNav.vue";
 
-import InnerLayout from "@/views/layouts/Inner-Layout.vue";
-import HistoryCard from "@/views/Knicks-History/HistoryCard.vue";
-import HistoryNav from "@/views/Knicks-History/HistoryNav.vue";
 </script>
 
 <template>
 
-  <inner-layout>
+    <p>Faculty page</p>
 
-    <p>History page</p>
+    <InnerLayouts>
+      <template>
+        <History-nav/>
+      </template>
 
-    <template #top>
-      <HistoryNav/>
-    </template>
+      <template>
+        This could be all the content for Mr. Basso
+        <router-view/>
+      </template>
 
-    <template #bottom>
-      ikd
-      <HistoryCard/>
-    </template>
-
-    <template #right-side>
-      Paragraphs
-      <router-view/>
-    </template>
-
-  </inner-layout>
+    </InnerLayouts>
 
 </template>
 

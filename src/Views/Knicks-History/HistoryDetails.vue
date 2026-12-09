@@ -38,7 +38,6 @@ div.container {
   border: 1px dotted red;
 
   img {
-    float: left;
     margin: 0 10px 10px 0;
   }
 }

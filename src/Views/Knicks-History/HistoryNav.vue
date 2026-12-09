@@ -8,13 +8,22 @@
 
     <div class="links">
       <a href="#">New faculty</a>
+
       <a href="#">Roster</a>
+
       <a href="">History</a>
+      <router-link to="{name: 'history-details'} ">History Details</router-link>
+
       <a href="#">Stats</a>
+
       <a href="#">News</a>
+
       <a href="#">Staff</a>
+
       <a href="#">Shop</a>
+
       <a href="#">Schedule</a>
+
       <a href="#">Settings</a>
       <router-link to="{name: 'Knicks-History'} ">Knicks History</router-link>
 

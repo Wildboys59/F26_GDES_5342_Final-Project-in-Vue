@@ -35,13 +35,9 @@
           </label>
         </nav>
 
-        <top-nav/>
-
         <main>
           <slot></slot>
         </main>
-
-        <bottom-nav/>
 
       </section>
     </section>
@@ -69,10 +65,6 @@ section.container {
     /*height: 100%;*/
     display: flex;
     flex-direction: column;
-
-    div.left-side {
-      display: none;
-    }
 
     section.inner {
       display: flex;
