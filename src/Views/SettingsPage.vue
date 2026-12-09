@@ -1,7 +1,5 @@
 <script setup>
-import SettingsPage from "@/Data/SettingsFile.js"
-
-importScripts(SettingsPage)
+import InnerLayout from "@/views/layouts/inner-Layout.vue";
 
 </script>
 
@@ -11,7 +9,7 @@ importScripts(SettingsPage)
 
 <style>
 @media screen and (width < 700px) {
-  .history-page {
+  .settings-page {
     font-size: 1rem !important;
   }
 }

@@ -33,7 +33,7 @@ section.History-nav {
     gap: 4px;
 
     a {
-      color: var(--black);
+      color: black;
       text-decoration: none;
 
       &:hover {
@@ -51,7 +51,7 @@ section.History-nav {
       flex-direction: column;
 
       a {
-        color: var(--burgundy);
+        color: #F48328;
       }
     }
   }

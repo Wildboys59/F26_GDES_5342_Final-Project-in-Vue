@@ -8,22 +8,13 @@ import NavTop from "@/components/NavTop.vue";
 
     <header>
       <router-link :to="{ name: 'home' }">
-        <img src="../../assets/files/historyHeader.gif" alt="HUMIS project"/>
+        <img src="../../assets/History-photo-Assets/Knicks-History-Top-Header.png" alt="Knicks header"/>
       </router-link>
 
-      <img src="../../assets/files/histBooks01.jpg" alt="Books on a table"/>
+      <img src="../../assets/History-photo-Assets/history-photo-knicks.jpg" alt="Knicks history"/>
     </header>
 
     <section class="middle">
-      <div class="left-side">
-
-        <left-nav/>
-
-        <div class="login-links">
-          <img src="../../assets/files/login-cis.gif" alt="Log into CIS"/>
-          <img src="../../assets/files/login-humis.gif" alt="Log into HUMIS"/>
-        </div>
-      </div>
 
       <section class="inner">
 
@@ -32,14 +23,15 @@ import NavTop from "@/components/NavTop.vue";
 
           <label for="major-navigation">
             <select name="major-navigation" id="major-navigation">
-              <option value="about-us.html">About us</option>
-              <option value="#">Faculty &amp; staff</option>
-              <option value="#">Undergraduate students</option>
-              <option value="#">Graduate students</option>
-              <option value="#">Courses &amp; syllabi</option>
-              <option value="#">News &amp; announcements</option>
-              <option value="#">Friends &amp; alumni</option>
-              <option value="#">Contact us</option>
+              <option value="">roster</option>
+              <option value="HistoryPage">history</option>
+              <option value="#">stats</option>
+              <option value="#">news</option>
+              <option value="#">staff</option>
+              <option value="#">shop</option>
+              <option value="#">schedule</option>
+              <option value="#">settings</option>
+              <router-link to="{name: 'Knicks-History'} ">Knicks History</router-link>
             </select>
           </label>
         </nav>

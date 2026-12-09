@@ -10,7 +10,7 @@ const loadHistory = async (id) => {
   history.value = newHistoryData.find(history => history.id === Number(id)) ?? null
 }
 
-console.log('What is the value of History now? ', facultyMember.value)
+console.log('What is the value of History now? ', history.value)
 
 watch(
     () => route.params.historyId,
@@ -23,9 +23,9 @@ watch(
   <div v-if="History" class="container">
     <h4 v-text="`${history.subtitle} ${history.description}}</h4>
 
-  <img :src="history.photo" alt=Knicks-history-photo
+    <img :src="history.photo"/>
 
-    <p v-text="history.data"/>
+    <p v-text="history.paragraphs"/>
 
   </div>
 
