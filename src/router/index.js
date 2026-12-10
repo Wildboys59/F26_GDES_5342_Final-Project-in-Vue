@@ -1,5 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from '../views/HomeView.vue'
+
 import Homepage from "@/views/new-stuff/Homepage.vue";
 import Roster from "@/views/new-stuff/Roster.vue";
 import Stats from "@/views/new-stuff/Stats.vue";
@@ -21,11 +21,6 @@ const router = createRouter({
       path: '/roster',
       name: 'roster',
       component: Roster
-    },
-    {
-      path: '/history',
-      name: 'history',
-      component: () => import('../components/HistoryPage.vue'),
     },
     {
       path: '/stats',
