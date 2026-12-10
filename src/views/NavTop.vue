@@ -28,6 +28,7 @@ const logoUrl = import.meta.env.BASE_URL + 'knicks-logo.png'
         <router-link :to="{ name: 'schedule' }">Schedule</router-link>
       </div>
 
+
       <span class="settings" aria-label="Settings icon">
         ⚙
       </span>
