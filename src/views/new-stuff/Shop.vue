@@ -79,5 +79,42 @@ h1 {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 36px;
   font-weight: bold;
+  color: white;
 }
+
+/* Mobile */
+.product-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.product-card {
+  width: 75%;
+  margin-bottom: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.product-img {
+  width: 100%;
+  display: block;
+}
+
+.product-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 12px 0 8px 0;
+  color: white;
+}
+
+.product-price {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+}
+
 </style>
