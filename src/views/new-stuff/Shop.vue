@@ -77,7 +77,7 @@ const products = ref([
 h1 {
   text-align: center;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 36px;
+  font-size: 48px;
   font-weight: bold;
   color: white;
 }
@@ -117,4 +117,26 @@ h1 {
   color: white;
 }
 
+/* Desktop */
+@media screen and (width >= 700px) {
+  .shop-container {
+    padding: 20px 40px 60px 40px;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .product-flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .product-card {
+    width: 28%;
+    margin-bottom: 50px;
+  }
+}
 </style>

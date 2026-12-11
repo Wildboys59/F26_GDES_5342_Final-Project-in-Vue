@@ -20,7 +20,12 @@ const router = createRouter({
     {
       path: '/roster',
       name: 'roster',
-      component: Roster
+      component: Roster,
+    },
+    {
+      path: '/history',
+      name: 'history',
+      component: History,
     },
     {
       path: '/stats',
