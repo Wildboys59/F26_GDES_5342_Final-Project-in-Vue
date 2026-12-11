@@ -1,18 +1,65 @@
 <script setup>
 import NewHistoryData from "@/data/NewHistoryData.js";
+import MainTemplate from "@/views/templates/MainTemplate.vue";
+
 </script>
 
 <template>
-  <h1>This is the Knicks History</h1>
+  <MainTemplate>
 
-  <div class="history-item" v-for="item in NewHistoryData">
-    <h1 v-text="item.Decades"/>
-    <h2 v-text="item.Subtitle"/>
-  </div>
+    <h1>This is the Knicks History</h1>
+
+    <div class="history-item" v-for="item in NewHistoryData">
+      <img class="history-img" :src="item.img" />
+      <h1 v-text="item.Decades"/>
+      <h2 v-text="item.Subtitle"/>
+      <p v-text="item.Description"/>
+    </div>
+
+  </MainTemplate>
 </template>
 
 <style scoped>
-h1 {
-  text-decoration: underline;
+
+p {
+  text-align: justify;
+  font-family: Roboto Mono, Menlo, Consolas, monospace;
+}
+
+h1, h2, h3 {
+  font-family: Georgia sans, serif;
+}
+
+h1 /*Big header*/
+{
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: .5rem;
+  margin-top: .5rem;
+  color: white;
+}
+
+h2 /*Subtitle*/
+{
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+  font-weight: 200;
+  color: white;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: 500px;
+
+
+}
+
+/*History-photo*/
+@media screen and (width < 700px) {
+  .photos {
+    font-size: 1rem !important;
+  }
 }
 </style>
