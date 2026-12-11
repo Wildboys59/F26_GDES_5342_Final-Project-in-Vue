@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 import Homepage from "@/views/new-stuff/Homepage.vue";
 import Roster from "@/views/new-stuff/Roster.vue";
+import History from "@/views/new-stuff/History.vue";
 import Stats from "@/views/new-stuff/Stats.vue";
 import News from "@/views/new-stuff/News.vue";
 import Staff from "@/views/new-stuff/Staff.vue";
