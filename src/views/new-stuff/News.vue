@@ -58,5 +58,44 @@ const newsItems = ref([
 </template>
 
 <style scoped>
+.news-container {
+  padding: 20px 20px 30px 20px;
+}
 
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Mobile */
+.news-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.news-card {
+  width: 100%;
+  margin-bottom: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.news-img {
+  width: 100%;
+  display: block;
+}
+
+.news-title {
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  margin: 12px 0 8px 0;
+  color: white;
+}
 </style>
