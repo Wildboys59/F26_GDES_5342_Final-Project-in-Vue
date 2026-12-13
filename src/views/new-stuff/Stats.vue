@@ -54,6 +54,8 @@ h2 /*description*/
 
 img {
   display: block;
+  float: left;
+  margin: 0 10px 10px 0;
   max-width: 100%;
   height: 500px;
 }

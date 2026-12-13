@@ -7,7 +7,7 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
 <template>
   <MainTemplate>
 
-    <h1>This is the Knicks History</h1>
+    <h1>Knicks History</h1>
 
     <div class="history-item" v-for="item in NewHistoryData">
       <img class="history-img" :src="item.img" />
