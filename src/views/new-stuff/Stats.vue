@@ -14,10 +14,10 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
       <h1 v-text="item.name"/>
       <h1 v-text="item.position"/>
       <h2 v-text="item.description"/>
-      <p v-text="item.gp"/>
-      <p v-text="item.ppg"/>
-      <p v-text="item.apg"/>
-      <p v-text="item.rpg"/>
+      <h3 v-text="item.gp"/>
+      <h3 v-text="item.ppg"/>
+      <h3 v-text="item.apg"/>
+      <h3 v-text="item.rpg"/>
     </div>
 
   </main-template>
@@ -52,11 +52,21 @@ h2 /*description*/
   color: white;
 }
 
+h3 /*stats*/
+{
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+  font-weight: 200;
+  color: white;
+}
+
+
 img {
   display: block;
   float: left;
   margin: 0 10px 10px 0;
-  max-width: 100%;
+  max-width: 500px;
   height: 500px;
 }
 

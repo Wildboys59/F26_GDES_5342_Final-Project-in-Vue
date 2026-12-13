@@ -51,15 +51,20 @@ h2 /*Subtitle*/
 img {
   display: block;
   max-width: 100%;
-  height: 500px;
+  height: 400px;
 
 
 }
 
 /*History-photo*/
 @media screen and (width < 700px) {
-  .photos {
-    font-size: 1rem !important;
+
+  .history-item {
+    padding: 20px 40px 60px 40px;
+  }
+
+  h1 {
+    font-size: 48px;
   }
 }
 </style>
