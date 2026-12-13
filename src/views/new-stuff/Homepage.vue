@@ -12,7 +12,7 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
 
       <div class="featured-image">
         <img
-            src="../../assets/knicks-championship.jpeg"
+            src="@/assets/knicks-championship.jpeg"
             alt="New York Knicks celebrating their championship"
         />
       </div>
@@ -79,131 +79,94 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
 <style scoped>
 h1 {
   color: #f48328;
-  font-size: 24px;
-  margin: 0 0 40px;
+  font-size: 28px;
+  margin: 0 0 20px;
 }
 
 .hero-grid {
   display: flex;
-
-  gap: 15px;
+  gap: 20px;
 }
-
+.featured-image {
+  width: 60%;
+  background-color: #0c395b;
+  display: flex;
+  align-items: center;
+}
 .featured-image img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
   display: block;
 }
-
-.featured-image {
-  width: 63%;
-  height: 270px;
-  background-color: #0c395b;
-}
-
 .game-panels {
-  width: 37%;
+  width: 40%;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 15px;
 }
-
 .game-card {
-  height: 129px;
   background-color: #0c395b;
-  border-radius: 5px;
-  padding: 10px;
+  border-radius: 6px;
+  padding: 18px;
+  flex: 1;
 }
-
-.game-card h2 {
-  font-size: 14px;
-  margin: 0 0 3px;
+.game-card h2, .explore h2 {
+  font-size: 20px;
+  margin: 0 0 12px;
 }
-
 .game-card h3 {
   color: #f48328;
-  font-size: 12px;
-  margin: 0 0 2px;
+  font-size: 17px;
+  margin: 0 0 8px;
 }
-
-.game-card h4 {
-  font-size: 12px;
-  margin: 0 0 5px;
+.game-card h4, .game-card p {
+  font-size: 14px;
+  margin: 6px 0;
 }
-
-.game-card p {
-  font-size: 9px;
-  margin: 4px 0;
-}
-
 .score {
   display: flex;
   justify-content: space-between;
   background-color: white;
   color: #086db5;
-  padding: 5px 8px;
-  width: 100%;
-  font-size: 12px;
+  padding: 10px;
+  font-size: 18px;
   font-weight: bold;
 }
-
 .schedule-button {
   display: inline-block;
   background-color: #f48328;
-  color: white;
-  padding: 5px 8px;
-  font-size: 9px;
+  color: #0c395b;
+  padding: 9px 12px;
+  margin-top: 8px;
+  font-size: 13px;
 }
-
 .explore {
-  margin-top: 90px;
-  padding: 20px;
+  margin-top: 30px;
 }
-
-.explore h2 {
-  font-size: 16px;
-  margin-bottom: 24px;
-}
-
 .explore-grid {
   display: flex;
-
-  flex-direction: row;
-  gap: 13px;
+  gap: 15px;
 }
-
 .explore-card {
-  width: 33%;
+  flex: 1;
   background-color: white;
   color: #086db5;
-  min-height: 70px;
-  padding: 10px;
+  padding: 20px;
+  border-radius: 6px;
+  text-decoration: none;
 }
-
 .explore-card h3 {
-  font-size: 14px;
-  margin: 0 0 5px;
+  font-size: 18px;
+  margin: 0 0 10px;
 }
-
 .explore-card p {
-  font-size: 9px;
+  font-size: 13px;
   margin: 0;
 }
-@media screen and (max-width: 700px) {
-  .hero-grid {
+@media screen and (max-width: 800px) {
+  .hero-grid, .explore-grid {
     flex-direction: column;
   }
-
   .featured-image, .game-panels {
-    width: 100%;
-  }
-
-  .explore-grid {
-    flex-direction: column;
-  }
-
-  .explore-card {
     width: 100%;
   }
 }
