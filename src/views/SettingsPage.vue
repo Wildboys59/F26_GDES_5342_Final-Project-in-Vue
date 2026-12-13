@@ -1,5 +1,5 @@
 <script setup>
-import InnerLayout from "@/views/layouts/inner-Layout.vue";
+
 
 </script>
 
