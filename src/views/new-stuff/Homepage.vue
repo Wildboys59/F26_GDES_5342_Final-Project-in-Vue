@@ -1,18 +1,18 @@
 <script setup>
 
 import MainTemplate from "@/views/templates/MainTemplate.vue";
-import championshipPhoto from "@/assets/knicks-championship.jpeg";
+
 </script>
 
 <template>
-  <main-template>
+  <MainTemplate>
     <h1>WELCOME TO THE GARDEN</h1>
 
     <section class="hero-grid">
 
       <div class="featured-image">
         <img
-            :src="championshipPhoto"
+            src="@/assets/knicks-championship.jpeg"
             alt="New York Knicks celebrating their championship"
         />
       </div>
@@ -40,12 +40,12 @@ import championshipPhoto from "@/assets/knicks-championship.jpeg";
           <p>NOV 25 • 7:30 PM ET</p>
           <p>MADISON SQUARE GARDEN</p>
 
-          <RouterLink
+          <router-link
               class="schedule-button"
               to="/schedule"
           >
             VIEW SCHEDULE →
-          </RouterLink>
+          </router-link>
         </section>
 
       </div>
@@ -56,242 +56,118 @@ import championshipPhoto from "@/assets/knicks-championship.jpeg";
 
       <div class="explore-grid">
 
-        <RouterLink class="explore-card" to="/roster">
+        <router-link class="explore-card" to="/roster">
           <h3>ROSTER</h3>
           <p>EXPLORE →</p>
-        </RouterLink>
+        </router-link>
 
-        <RouterLink class="explore-card" to="/stats">
+        <router-link class="explore-card" to="/stats">
           <h3>STATS</h3>
           <p>EXPLORE →</p>
-        </RouterLink>
+        </router-link>
 
-        <RouterLink class="explore-card" to="/history">
+        <router-link class="explore-card" to="/history">
           <h3>HISTORY</h3>
           <p>EXPLORE →</p>
-        </RouterLink>
+        </router-link>
 
       </div>
     </section>
-  </main-template>
+  </MainTemplate>
 </template>
 
 <style scoped>
-.knicks-home {
-  background-color: #0d6eaa;
-  border: 16px solid #f48328;
-  border-top: none;
-  padding: 36px 4.5% 52px;
-  color: white;
-}
-
 h1 {
   color: #f48328;
-  font-size: 24px;
-  margin: 0 0 40px;
-  font-weight: bold;
+  font-size: 28px;
+  margin: 0 0 20px;
 }
 
 .hero-grid {
-  display: grid;
-  grid-template-columns: 1.76fr 1fr;
-  gap: 15px;
-}
-
-/* Championship photo */
-
-.featured-image {
-  background-color: #0c395b;
-  aspect-ratio: 1.88;
-  position: relative;
-  overflow: hidden;
-}
-
-.featured-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 35%;
-  display: block;
-}
-
-/* Game information panels */
-
-.game-panels {
-  display: grid;
-  grid-template-rows: 1fr 1fr;
-  gap: 15px;
-}
-
-.game-card {
-  background-color: #0c395b;
-  border-radius: 8px;
-  padding: 24px;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
+  gap: 20px;
 }
-
-.game-card h2 {
-  color: white;
-  font-size: 20px;
-  font-weight: bold;
-  margin: 0 0 12px;
-}
-
-.game-card h3 {
-  color: #f48328;
-  font-size: 22px;
-  font-weight: bold;
-  margin: 0 0 8px;
-}
-
-.game-card h4 {
-  color: white;
-  font-size: 18px;
-  font-weight: bold;
-  margin: 0 0 16px;
-}
-
-.game-card p {
-  color: white;
-  font-family: Georgia, serif;
-  font-size: 13px;
-  line-height: 1.5;
-  margin: 4px 0;
-}
-
-/* Scoreboard */
-
-.score {
-  background-color: white;
-  color: #086db5;
+.featured-image {
+  width: 60%;
+  background-color: #0c395b;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 12px 16px;
-  margin: 8px 0 12px;
+}
+.featured-image img {
   width: 100%;
-  max-width: none;
-  border-radius: 4px;
+  display: block;
+}
+.game-panels {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.game-card {
+  background-color: #0c395b;
+  border-radius: 6px;
+  padding: 18px;
+  flex: 1;
+}
+.game-card h2, .explore h2 {
   font-size: 20px;
-  font-weight: bold;
+  margin: 0 0 12px;
 }
-
-.score span {
-  font-weight: bold;
+.game-card h3 {
+  color: #f48328;
+  font-size: 17px;
+  margin: 0 0 8px;
 }
-
-.score span:nth-child(2) {
-  font-size: 26px;
-}
-
-.score + p {
-  text-align: center;
-}
-
-/* Schedule button */
-
-.schedule-button {
-  display: block;
-  background-color: #f48328;
-  color: white;
-  padding: 12px 16px;
-  margin-top: 16px;
-  border-radius: 4px;
-  font-size: 13px;
-  font-weight: bold;
-  text-align: center;
-  text-decoration: none;
-  transition: background-color 0.2s;
-}
-
-.schedule-button:hover {
-  background-color: white;
-  color: #086db5;
-}
-
-/* Explore the Knicks */
-
-.explore {
-  margin-top: 90px;
-  padding: 0 3%;
-}
-
-.explore h2 {
-  font-size: 16px;
-  font-weight: bold;
-  margin: 0 0 24px;
-}
-
-.explore-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 13px;
-}
-
-.explore-card {
-  display: block;
-  background-color: white;
-  color: #086db5;
-  min-height: 70px;
-  padding: 10px;
-  text-decoration: none;
-  transition: background-color 0.2s;
-}
-
-.explore-card h3 {
+.game-card h4, .game-card p {
   font-size: 14px;
-  font-weight: bold;
-  margin: 0 0 5px;
+  margin: 6px 0;
 }
-
+.score {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  color: #086db5;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+.schedule-button {
+  display: inline-block;
+  background-color: #f48328;
+  color: #0c395b;
+  padding: 9px 12px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+.explore {
+  margin-top: 30px;
+}
+.explore-grid {
+  display: flex;
+  gap: 15px;
+}
+.explore-card {
+  flex: 1;
+  background-color: white;
+  color: #086db5;
+  padding: 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.explore-card h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
 .explore-card p {
-  font-size: 9px;
+  font-size: 13px;
   margin: 0;
 }
-
-.explore-card:hover {
-  background-color: #f48328;
-  color: white;
-}
-
-/* Mobile layout */
-
-@media (max-width: 700px) {
-  .knicks-home {
-    padding: 25px 20px;
-    border-width: 10px;
+@media screen and (max-width: 800px) {
+  .hero-grid, .explore-grid {
+    flex-direction: column;
   }
-
-  .hero-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .featured-image {
-    aspect-ratio: 1.5;
-  }
-
-  .game-panels {
-    grid-template-rows: auto auto;
-  }
-
-  .game-card {
-    padding: 18px;
-  }
-
-  .explore {
-    margin-top: 40px;
-    padding: 0;
-  }
-
-  .explore-grid {
-    grid-template-columns: 1fr;
-  }
-
-  h1 {
-    font-size: 22px;
-    margin-bottom: 25px;
+  .featured-image, .game-panels {
+    width: 100%;
   }
 }
 </style>

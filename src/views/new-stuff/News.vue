@@ -92,10 +92,33 @@ h1 {
 }
 
 .news-title {
-  font-size: 16px;
+  font-size: 14px;
   font-weight: bold;
   text-align: center;
   margin: 12px 0 8px 0;
   color: white;
+}
+
+/* Desktop */
+@media screen and (width >= 700px) {
+  .news-container {
+    padding: 20px 40px 60px 40px;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .news-flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .news-card {
+    width: 28%;
+    margin-bottom: 50px;
+  }
 }
 </style>
