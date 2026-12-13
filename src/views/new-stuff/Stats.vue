@@ -6,7 +6,7 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
 
 <template>
   <main-template>
-    <h1>This is our stats.</h1>
+    <h1>This is our stats page</h1>
 
     <div class="Stats-item" v-for="item in StatsData">
 
