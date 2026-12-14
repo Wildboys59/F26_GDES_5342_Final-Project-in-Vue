@@ -82,5 +82,17 @@ h1 {
   color: white;
 }
 
+@media screen and (width < 700px) {
+  .staffs-container {
+    flex-direction: column;
+  }
 
+  .staff-img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+}
 </style>

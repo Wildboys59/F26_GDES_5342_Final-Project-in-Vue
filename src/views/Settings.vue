@@ -1,5 +1,5 @@
 <script setup>
-
+import mainTemplate from "@/views/templates/MainTemplate.vue";
 
 </script>
 
