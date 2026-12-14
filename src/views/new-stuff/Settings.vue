@@ -55,16 +55,7 @@ h1 /*Big header*/
   display: block;
 }
 
-.row h2 {
-  display: flex;
-  font-size: 4rem;
-  flex-direction: row;
-  font-family: Georgia sans, serif;
-  color: #f48328;
-  margin-bottom: 1rem;
-  margin-top: 1rem;
-}
-.row h3 {
+.row h2, h3 {
   display: flex;
   font-size: 4rem;
   flex-direction: row;
@@ -85,6 +76,7 @@ h1 /*Big header*/
   cursor: pointer;
   font-size: 3rem;
 }
+
 .yes-no {
   display: flex;
   gap: 6rem;
