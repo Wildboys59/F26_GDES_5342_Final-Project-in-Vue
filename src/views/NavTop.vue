@@ -1,22 +1,14 @@
 <script setup>
-const links = [
-  {name: 'ROSTER', path: '/roster'},
-  {name: 'HISTORY', path: '/history'},
-  {name: 'STATS', path: '/stats'},
-  {name: 'NEWS', path: '/news'},
-  {name: 'STAFF', path: '/staff'},
-  {name: 'SHOP', path: '/shop'},
-  {name: 'SCHEDULE', path: '/schedule'},
-]
 
 const logoUrl = import.meta.env.BASE_URL + 'knicks-logo.png'
+import logo from "@/assets/knicks-logo.png"
 </script>
 
 <template>
   <header class="header">
     <nav class="navbar">
       <router-link :to="{ name: 'home' }" class="logo">
-        <img :src="logoUrl" alt="New York Knicks"/>
+        <img :src="logo" alt="New York Knicks"/>
       </router-link>
 
       <div class="nav-links">
