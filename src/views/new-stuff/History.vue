@@ -10,7 +10,7 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
     <h1>Knicks History</h1>
 
     <div class="history-item" v-for="item in NewHistoryData">
-      <img class="history-img" :src="item.img" />
+      <img class="history-img" :src="item.img"/>
       <h1 v-text="item.Decades"/>
       <h2 v-text="item.Subtitle"/>
       <p v-text="item.Description"/>
@@ -48,23 +48,28 @@ h2 /*Subtitle*/
   color: white;
 }
 
+.history-item {
+  gap: 5rem;
+}
+
 img {
   display: block;
   max-width: 100%;
   height: 400px;
-
-
 }
 
 /*History-photo*/
 @media screen and (width < 700px) {
-
   .history-item {
-    padding: 20px 40px 60px 40px;
+    flex-direction: column;
   }
 
-  h1 {
-    font-size: 48px;
+  .history-img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
   }
 }
 </style>

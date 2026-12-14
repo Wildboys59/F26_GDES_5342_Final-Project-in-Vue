@@ -30,9 +30,11 @@ const logoUrl = import.meta.env.BASE_URL + 'knicks-logo.png'
       </div>
 
 
-      <span class="settings" aria-label="Settings icon">
+      <router-link to=" {name: 'settings'}" class="settings icon">
+        <span class="settings" aria-label="Settings icon">
         ⚙
       </span>
+      </router-link>
     </nav>
   </header>
 </template>
@@ -111,7 +113,7 @@ const logoUrl = import.meta.env.BASE_URL + 'knicks-logo.png'
     font-size: 14px;
   }
 
-  .settings {
+  .settings-link {
     font-size: 42px;
   }
 }

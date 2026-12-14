@@ -10,7 +10,7 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
 
     <div class="Stats-item" v-for="item in StatsData">
 
-      <img class="Stats-img" :src="item.img" />
+      <img class="stats-img" :src="item.img"/>
       <h1 v-text="item.name"/>
       <h1 v-text="item.position"/>
       <h2 v-text="item.description"/>
@@ -61,19 +61,29 @@ h3 /*stats*/
   color: white;
 }
 
+.Stats-item {
+  gap: 5rem;
+}
 
 img {
   display: block;
-  float: left;
   margin: 0 10px 10px 0;
   max-width: 500px;
   height: 500px;
 }
 
-/*History-photo*/
+/*Stats-photo*/
 @media screen and (width < 700px) {
-  .photos {
-    font-size: 1rem !important;
+  .stats-item- {
+    flex-direction: column;
+  }
+
+  .stats-img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
   }
 }
 </style>
