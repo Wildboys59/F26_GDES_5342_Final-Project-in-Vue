@@ -39,15 +39,16 @@ const notifications = ref(true)
   </main-template>
 </template>
 
-<style>
+<style scoped>
 
 h1 /*Big header*/
 {
-  font-size: 10rem;
+  font-size: 3rem;
   font-weight: 700;
   margin-bottom: .5rem;
   margin-top: .5rem;
   color: white;
+  font-family: Georgia sans, serif;
 }
 
 .row {
@@ -87,10 +88,6 @@ h1 /*Big header*/
 .yes-no {
   display: flex;
   gap: 6rem;
-}
-
-.yes-no button-off {
-  opacity: 25%;
 }
 
 .slider-box {
