@@ -139,4 +139,19 @@ h1 {
     margin-bottom: 50px;
   }
 }
+@media screen and (width < 700px) {
+
+  .shop-container {
+    flex-direction: column;
+  }
+
+  .product-card {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    float: left;
+  }
+}
 </style>

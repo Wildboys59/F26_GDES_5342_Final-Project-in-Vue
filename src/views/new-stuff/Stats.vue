@@ -6,20 +6,26 @@ import MainTemplate from "@/views/templates/MainTemplate.vue";
 
 <template>
   <main-template>
-    <h1>This is our stats page</h1>
-
-    <div class="Stats-item" v-for="item in StatsData">
-
-      <img class="stats-img" :src="item.img"/>
-      <h1 v-text="item.name"/>
-      <h1 v-text="item.position"/>
-      <h2 v-text="item.description"/>
-      <h3 v-text="item.gp"/>
-      <h3 v-text="item.ppg"/>
-      <h3 v-text="item.apg"/>
-      <h3 v-text="item.rpg"/>
+    <div>
+    <h1>Season Stats </h1>
     </div>
 
+    <div class="Stats-item"/>
+    <div
+        v-for="item in StatsData">
+    <img class="stats-img" :src="item.img" :alt="item.img"/>
+      <div class="player-info">
+      <h1>{{ item.name }}</h1>
+      <h1>{{ item.position }}</h1>
+      </div>
+
+        <p class="stats-item-list">
+          <span>{{item.gp}}</span>
+          <span>{{ item.ppg }}</span>
+          <span>{{ item.apg }}</span>
+          <span>{{ item.rpg }}</span>
+        </p>
+    </div>
   </main-template>
 </template>
 
@@ -30,51 +36,43 @@ p {
   font-family: Roboto Mono, Menlo, Consolas, monospace;
 }
 
-h1, h2, h3 {
-  font-family: Georgia sans, serif;
-}
-
-h1 /*name & position*/
-{
-  font-size: 3rem;
+.player-info {
+  font-size: 5rem;
   font-weight: 700;
-  margin-bottom: .5rem;
-  margin-top: .5rem;
-  color: white;
-}
-
-h2 /*description*/
-{
-  font-size: 2rem;
-  margin-bottom: 0.3rem;
-  text-transform: uppercase;
-  font-weight: 200;
-  color: white;
-}
-
-h3 /*stats*/
-{
-  font-size: 1.5rem;
-  margin-bottom: 0.3rem;
-  text-transform: uppercase;
-  font-weight: 200;
-  color: white;
+  padding: 10px;
+  background-color: #0c395b;
+  flex-direction: column;
 }
 
 .Stats-item {
-  gap: 5rem;
+  display: flex;
+  gap: 24px;
+ margin: 16px;
+
 }
 
-img {
-  display: block;
-  margin: 0 10px 10px 0;
+.stats-img {
+  display: flex;
+  margin: 0 10px 35px 10px;
   max-width: 500px;
   height: 500px;
+  flex-direction: column;
+  background-color: #0c395b;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.stats-item-list {
+  gap: 5rem;
+  display: flex;
+  align-items: flex-start;
+  border-radius: 5px;
 }
 
 /*Stats-photo*/
 @media screen and (width < 700px) {
-  .stats-item- {
+
+  .Stats-item- {
     flex-direction: column;
   }
 
@@ -84,6 +82,7 @@ img {
     height: auto;
     display: block;
     margin: 0 auto;
+    float: left;
   }
 }
 </style>

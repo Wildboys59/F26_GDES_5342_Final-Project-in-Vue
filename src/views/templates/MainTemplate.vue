@@ -17,5 +17,6 @@
   border-top: none;
   padding: 36px 4.5% 52px;
   color: white;
+  min-height: 800px;
 }
 </style>
