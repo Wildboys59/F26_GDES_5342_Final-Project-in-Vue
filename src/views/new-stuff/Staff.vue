@@ -82,17 +82,63 @@ h1 {
   color: white;
 }
 
-@media screen and (width < 700px) {
+/* Mobile */
+.staffs-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.staffs-card {
+  width: 100%;
+  margin-bottom: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.staff-img {
+  width: 100%;
+  display: block;
+}
+
+.staff-title {
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  margin: 12px 0 8px 0;
+  color: white;
+}
+
+.staff-position {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+  text-align: center;
+}
+
+/* Desktop */
+@media screen and (width >= 700px) {
   .staffs-container {
-    flex-direction: column;
+    padding: 20px 40px 60px 40px;
   }
 
-  .staff-img {
-    width: 100%;
-    max-width: 900px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
+  h1 {
+    font-size: 48px;
+  }
+
+  .staffs-flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .staffs-card {
+    width: 28%;
+    margin-bottom: 50px;
   }
 }
 </style>
