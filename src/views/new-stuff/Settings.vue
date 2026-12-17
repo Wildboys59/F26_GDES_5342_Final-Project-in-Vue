@@ -2,7 +2,8 @@
 import {ref} from 'vue';
 import mainTemplate from "@/views/templates/MainTemplate.vue";
 
-const notifications = ref(true)
+const isOrange = ref(true)
+const isNotificationsTurnedOn = ref(false)
 </script>
 
 <template>
@@ -13,27 +14,26 @@ const notifications = ref(true)
       <h2 class="row"/>
       <h2 class="label">Notifications</h2>
       <div class="yes-no">
-        <button :class="{off: notifications}" @click="notifcations = true">yes</button>
-        <button :class="{off: notifications}" @click="notifcations = false">no</button>
+        <button :class="{ 'on': isNotificationsTurnedOn }" @click="isNotificationsTurnedOn = true">yes</button>
+        <button :class="{ 'off' : !isNotificationsTurnedOn}" @click="isNotificationsTurnedOn = false">no</button>
       </div>
     </div>
 
     <div class="row">
-      <h2 class="label">Brightnesss</h2>
-      <div class="slider">
-        <div class="slider-box"></div>
+      <h2 class="label">Color Background</h2>
 
-        <div class="row">
-          <h3>Apperance</h3>
-        </div>
+      <div class="slider-box" :class="{ 'blue' : !isOrange }" @click="isOrange = !isOrange"/>
 
-        <div class="row">
-          <h3>About</h3>
-        </div>
+      <div class="row">
+        <h3>Appearance</h3>
+      </div>
 
-        <div class="row">
-          <h3>Help & Support</h3>
-        </div>
+      <div class="row">
+        <h3>About</h3>
+      </div>
+
+      <div class="row">
+        <h3>Help & Support</h3>
       </div>
     </div>
   </main-template>
@@ -65,21 +65,34 @@ h1 /*Big header*/
   margin-top: 1rem;
 }
 
-.yes-no button {
-  width: 120px;
-  height: 80px;
-  display: flex;
-  text-align: center;
-  gap: 5rem;
-  background-color: white;
-  color: #0c395b;
-  cursor: pointer;
-  font-size: 3rem;
-}
-
 .yes-no {
   display: flex;
   gap: 6rem;
+
+  button {
+    width: 120px;
+    height: 80px;
+    display: flex;
+    gap: 5rem;
+    justify-content: center;
+    background-color: white;
+    color: #0c395b;
+    cursor: pointer;
+    font-size: 3rem;
+    text-align: center;
+
+    &.on, &.off {
+      color: white;
+    }
+
+    &.on {
+      background-color: var(--Knicksorgange);
+    }
+
+    &.off {
+      background-color: var(--Knicksdarkblue);
+    }
+  }
 }
 
 .slider-box {
@@ -90,5 +103,9 @@ h1 /*Big header*/
   border: 15px solid white;
   margin: 0;
   cursor: pointer;
+
+  &.blue {
+    background-color: var(--Knicksblue);
+  }
 }
 </style>
