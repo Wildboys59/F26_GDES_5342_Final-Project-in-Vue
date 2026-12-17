@@ -36,16 +36,17 @@ h1 /*Big header*/
   font-weight: 700;
   margin-bottom: .5rem;
   margin-top: .5rem;
-  color: white;
+  color: var(--Knicksorgange);
 }
 
 h2 /*Subtitle*/
 {
   font-size: 2rem;
+  margin-top: -.5rem;
   margin-bottom: 0.3rem;
   text-transform: uppercase;
   font-weight: 200;
-  color: white;
+  color: var(--Knicksorgange);
 }
 
 .history-item {

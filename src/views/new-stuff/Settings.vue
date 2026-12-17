@@ -60,7 +60,7 @@ h1 /*Big header*/
   font-size: 4rem;
   flex-direction: row;
   font-family: Georgia sans, serif;
-  color: #f48328;
+  color: var(--Knicksorgange);
   margin-bottom: 1rem;
   margin-top: 1rem;
 }
@@ -76,7 +76,7 @@ h1 /*Big header*/
     gap: 5rem;
     justify-content: center;
     background-color: white;
-    color: #0c395b;
+    color: var(--Knicksdarkblue);
     cursor: pointer;
     font-size: 3rem;
     text-align: center;
@@ -99,7 +99,7 @@ h1 /*Big header*/
   display: block;
   width: 360px;
   height: 100px;
-  background-color: #f48328;
+  background-color: var(--Knicksorgange);
   border: 15px solid white;
   margin: 0;
   cursor: pointer;
