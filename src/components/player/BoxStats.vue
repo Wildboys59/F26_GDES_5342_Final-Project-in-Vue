@@ -29,15 +29,19 @@ section.box-stats {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  flex: 1;
   align-items: center;
+  justify-content: center;
 
   .label {
     font-size: 0.5rem;
+    text-align: center;
   }
 
   .value {
     font-size: 1rem;
     font-weight: bold;
+    text-align: center;
   }
 }
 </style>

@@ -8,7 +8,7 @@ import BoxStats from "@/components/player/BoxStats.vue";
 <template>
   <main-template>
     <div>
-      <h1>Season Stats </h1>
+      <h1>Season Stats</h1>
     </div>
 
     <div v-for="item in StatsData" class="stats-item">
@@ -17,7 +17,7 @@ import BoxStats from "@/components/player/BoxStats.vue";
       <div class="stats-box-score">
         <div class="player-info">
           <h1>{{ item.name }}</h1>
-          <h1>{{ item.position }}</h1>
+          <h3>{{ item.position }}</h3>
         </div>
 
         <div class="stats-item-list">
@@ -44,20 +44,18 @@ p {
 .stats-item {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  margin: 16px;
-  border: 3px solid yellow;
+  gap: 0 50px;
+  margin-bottom: 16px;
 
   .stats-img {
     display: flex;
-    margin: 0 10px 35px 10px;
-    max-width: 500px;
-    //height: 500px;
+    margin: 0 50px 0 0;
+    max-height: 400px;
+    max-width: 350px;
     flex-direction: column;
     background-color: var(--Knicksdarkblue);
     padding: 12px;
     border-radius: 6px;
-    //flex: 1;
   }
 
   .stats-box-score {
@@ -70,9 +68,22 @@ p {
       font-size: 5rem;
       font-weight: 700;
       padding: 10px;
-      //background-color: var(--Knicksdarkblue);
-      //flex-direction: column;
-      border: 1px dotted red;
+    }
+    .player-info h1 {
+      display: flex;
+      font-size: 4rem;
+      flex-direction: row;
+      font-family: Georgia sans, serif;
+      color: var(--Knicksorgange);
+      margin-bottom: -2rem;
+    }
+
+    .player-info h3 {
+      display: flex;
+      font-size: 2rem;
+      flex-direction: row;
+      font-family: Georgia sans, serif;
+      color: var(--Knicksorgange);
     }
 
     .stats-item-list {
@@ -80,10 +91,9 @@ p {
       gap: 2rem;
       display: flex;
       justify-content: space-between;
-      //align-items: flex-start;
       border-radius: 5px;
       padding: 1rem;
-      //width: 100%;
+      text-align: center;
 
       div.pipe {
         background-color: var(--Knicksdarkblue);
@@ -95,7 +105,6 @@ p {
   }
 }
 
-
 /*Stats-photo*/
 @media screen and (width > 1100px) {
   .stats-item {
@@ -103,12 +112,7 @@ p {
   }
 
   .stats-img {
-    //width: 100%;
-    //max-width: 900px;
-    //height: auto;
-    //display: block;
-    //margin: 0 auto;
-    //float: left;
+    margin: 0 0 -30px 0;
   }
 }
 </style>
